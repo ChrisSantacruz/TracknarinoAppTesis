@@ -1,0 +1,20 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+!**/.env.example
+**/firebase-key.json
+**/client_secret*.json
+config/google.dev.json
+
+# Dependencies and build artifacts
+**/node_modules/
+**/.dart_tool/
+**/build/
+**/dist/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

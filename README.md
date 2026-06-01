@@ -463,3 +463,4 @@ Proyecto desarrollado por:
 - Luis Inguilan
 
 TrackNariño representa una propuesta tecnológica para modernizar la logística de carga en Nariño, fortaleciendo visibilidad, seguridad, trazabilidad y continuidad operativa.
+
